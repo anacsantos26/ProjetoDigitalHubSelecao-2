@@ -1,0 +1,27 @@
+html{
+    scroll-behavior: smooth;
+}
+ 
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.hero{
+    background-color: #0b573d;
+    color: white;
+    padding: 85px 0;
+}
+
+ section {
+    padding-top: 75PX;
+    padding-bottom: 75px;
+}
+
+section-pad {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.card {
+    border-radius: 12px;
+}
